@@ -66,6 +66,10 @@ export default function App() {
         <div className="hero-content">
           <div className="hero-text">
             <h1 className="scan-text">NGOMBA Giovanni</h1>
+            <p className="hero-subtitle">
+  Ingénieur en cybersécurité passionné par l’art de protéger, détecter et neutraliser les menaces numériques. Bienvenue dans mon univers technique et stratégique.
+</p>
+
             <p>Étudiant en Réseaux & Cybersécurité</p>
             <a href="#contact" className="btn">Me Contacter</a>
           </div>

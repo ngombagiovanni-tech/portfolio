@@ -669,3 +669,10 @@ body::before {
   50% { left: 100%; }
   100% { left: -100%; }
 }
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #00ff88;
+  font-family: 'Courier New', monospace;
+  text-shadow: 0 0 5px #00ff88;
+  margin-top: 1rem;
+}
